@@ -1,0 +1,3 @@
+LIBRARY handy
+EXPORTS
+    dangmod_init=crosstalk2handy_hdy_init
